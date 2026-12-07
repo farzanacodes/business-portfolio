@@ -1,0 +1,11 @@
+database/db.php
+.env
+.env.*
+database/db.php
+database/db.php
+.env
+.env.*
+error_log
+**/error_log
+PHPMailer/symconf.php
+include/email-setting.php
